@@ -1,0 +1,57 @@
+{
+  "region": "亚太_东京",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 17,
+  "total_epochs": 17,
+  "satellites": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G14",
+    "G16",
+    "G17",
+    "G19",
+    "G21",
+    "G22",
+    "G27",
+    "G30"
+  ],
+  "sat_detail": {
+    "G": {
+      "G01": 1,
+      "G02": 1,
+      "G03": 1,
+      "G04": 1,
+      "G05": 1,
+      "G06": 1,
+      "G07": 1,
+      "G08": 1,
+      "G09": 1,
+      "G14": 1,
+      "G16": 1,
+      "G17": 1,
+      "G19": 1,
+      "G21": 1,
+      "G22": 1,
+      "G27": 1,
+      "G30": 1
+    }
+  },
+  "file_size": 1139,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_080000\\parsed_data\\亚太_东京_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_080000\\parsed_data\\亚太_东京_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008831775253683.bin?auth_key=1775261407-0-0-31feb0e9b7a48932f30139bb0e6baa1c",
+    "code": 0
+  }
+}

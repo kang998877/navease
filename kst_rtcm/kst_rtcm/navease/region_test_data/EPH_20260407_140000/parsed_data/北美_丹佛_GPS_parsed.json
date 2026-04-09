@@ -1,0 +1,57 @@
+{
+  "region": "北美_丹佛",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 17,
+  "total_epochs": 17,
+  "satellites": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G06",
+    "G08",
+    "G09",
+    "G10",
+    "G12",
+    "G16",
+    "G17",
+    "G19",
+    "G25",
+    "G26",
+    "G28",
+    "G31",
+    "G32"
+  ],
+  "sat_detail": {
+    "G": {
+      "G01": 1,
+      "G02": 1,
+      "G03": 1,
+      "G04": 1,
+      "G06": 1,
+      "G08": 1,
+      "G09": 1,
+      "G10": 1,
+      "G12": 1,
+      "G16": 1,
+      "G17": 1,
+      "G19": 1,
+      "G25": 1,
+      "G26": 1,
+      "G28": 1,
+      "G31": 1,
+      "G32": 1
+    }
+  },
+  "file_size": 1139,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260407_140000\\parsed_data\\北美_丹佛_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260407_140000\\parsed_data\\北美_丹佛_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0009071775534463.bin?auth_key=1775542228-0-0-b44bc8bbadb8b88227da664ee1e9f4ae",
+    "code": 0
+  }
+}

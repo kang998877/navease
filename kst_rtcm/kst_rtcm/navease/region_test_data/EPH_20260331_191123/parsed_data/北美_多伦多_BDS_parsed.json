@@ -1,0 +1,67 @@
+{
+  "region": "北美_多伦多",
+  "system": "BDS",
+  "data_type": "eph",
+  "num_satellites": 22,
+  "total_epochs": 22,
+  "satellites": [
+    "C01",
+    "C04",
+    "C08",
+    "C11",
+    "C12",
+    "C13",
+    "C19",
+    "C20",
+    "C22",
+    "C23",
+    "C27",
+    "C28",
+    "C30",
+    "C32",
+    "C34",
+    "C36",
+    "C37",
+    "C38",
+    "C43",
+    "C46",
+    "C48",
+    "C49"
+  ],
+  "sat_detail": {
+    "C": {
+      "C01": 1,
+      "C04": 1,
+      "C08": 1,
+      "C11": 1,
+      "C12": 1,
+      "C13": 1,
+      "C19": 1,
+      "C20": 1,
+      "C22": 1,
+      "C23": 1,
+      "C27": 1,
+      "C28": 1,
+      "C30": 1,
+      "C32": 1,
+      "C34": 1,
+      "C36": 1,
+      "C37": 1,
+      "C38": 1,
+      "C43": 1,
+      "C46": 1,
+      "C48": 1,
+      "C49": 1
+    }
+  },
+  "file_size": 1540,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_191123\\parsed_data\\北美_多伦多_BDS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_191123\\parsed_data\\北美_多伦多_BDS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0004951774954888.bin?auth_key=1774956110-0-0-e8671838c4e79d1ebd5ead1a8aa72645",
+    "code": 0
+  }
+}

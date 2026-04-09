@@ -1,0 +1,23 @@
+{
+  "region": "中东_卡塔尔",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010261775301365.bin?auth_key=1775304655-0-0-44105704f14c372f69980c6aa414615d",
+    "code": 0
+  }
+}

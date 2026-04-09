@@ -1,0 +1,53 @@
+{
+  "region": "北美_洛杉矶",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 15,
+  "total_epochs": 15,
+  "satellites": [
+    "E02",
+    "E03",
+    "E05",
+    "E07",
+    "E08",
+    "E09",
+    "E13",
+    "E15",
+    "E16",
+    "E18",
+    "E25",
+    "E26",
+    "E31",
+    "E32",
+    "E34"
+  ],
+  "sat_detail": {
+    "E": {
+      "E02": 1,
+      "E03": 1,
+      "E05": 1,
+      "E07": 1,
+      "E08": 1,
+      "E09": 1,
+      "E13": 1,
+      "E15": 1,
+      "E16": 1,
+      "E18": 1,
+      "E25": 1,
+      "E26": 1,
+      "E31": 1,
+      "E32": 1,
+      "E34": 1
+    }
+  },
+  "file_size": 1035,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_160019\\parsed_data\\北美_洛杉矶_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_160019\\parsed_data\\北美_洛杉矶_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0001601774943586.bin?auth_key=1774944714-0-0-c1aa372eba62a7a9e9833e9e7fbdf752",
+    "code": 0
+  }
+}

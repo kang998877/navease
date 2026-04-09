@@ -1,0 +1,7 @@
+{
+  "region": "南美_布宜诺斯艾利斯",
+  "system": "BDS",
+  "data_type": "eph",
+  "error": "No module named 'kst_rtcm'",
+  "file_size": 1120
+}

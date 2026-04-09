@@ -1,0 +1,51 @@
+{
+  "region": "中国_北京",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 14,
+  "total_epochs": 14,
+  "satellites": [
+    "E04",
+    "E06",
+    "E09",
+    "E13",
+    "E14",
+    "E15",
+    "E19",
+    "E21",
+    "E23",
+    "E26",
+    "E27",
+    "E29",
+    "E31",
+    "E33"
+  ],
+  "sat_detail": {
+    "E": {
+      "E04": 1,
+      "E06": 1,
+      "E09": 1,
+      "E13": 1,
+      "E14": 1,
+      "E15": 1,
+      "E19": 1,
+      "E21": 1,
+      "E23": 1,
+      "E26": 1,
+      "E27": 1,
+      "E29": 1,
+      "E31": 1,
+      "E33": 1
+    }
+  },
+  "file_size": 966,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_100000\\parsed_data\\中国_北京_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_100000\\parsed_data\\中国_北京_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010031775440362.bin?auth_key=1775441403-0-0-52f6af821c0a3935e83799197cd32456",
+    "code": 0
+  }
+}

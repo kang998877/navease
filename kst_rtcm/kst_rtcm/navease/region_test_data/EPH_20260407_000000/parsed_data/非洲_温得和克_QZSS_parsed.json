@@ -1,0 +1,25 @@
+{
+  "region": "非洲_温得和克",
+  "system": "QZSS",
+  "data_type": "eph",
+  "num_satellites": 1,
+  "total_epochs": 1,
+  "satellites": [
+    "J08"
+  ],
+  "sat_detail": {
+    "J": {
+      "J08": 1
+    }
+  },
+  "file_size": 67,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260407_000000\\parsed_data\\非洲_温得和克_QZSS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260407_000000\\parsed_data\\非洲_温得和克_QZSS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010101775487859.bin?auth_key=1775491819-0-0-65e08bac92f7811a8946940a6b6520be",
+    "code": 0
+  }
+}

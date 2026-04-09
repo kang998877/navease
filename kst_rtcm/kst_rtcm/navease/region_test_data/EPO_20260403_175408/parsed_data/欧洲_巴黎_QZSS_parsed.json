@@ -1,0 +1,23 @@
+{
+  "region": "欧洲_巴黎",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010261775204671.bin?auth_key=1775210676-0-0-16fdce280f231d607a9048bf00cd1c24",
+    "code": 0
+  }
+}

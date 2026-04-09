@@ -1,0 +1,29 @@
+{
+  "region": "中东_安曼",
+  "system": "QZSS",
+  "data_type": "eph",
+  "num_satellites": 3,
+  "total_epochs": 3,
+  "satellites": [
+    "J02",
+    "J03",
+    "J08"
+  ],
+  "sat_detail": {
+    "J": {
+      "J02": 1,
+      "J03": 1,
+      "J08": 1
+    }
+  },
+  "file_size": 201,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_140000\\parsed_data\\中东_安曼_QZSS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_140000\\parsed_data\\中东_安曼_QZSS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010081775278935.bin?auth_key=1775283021-0-0-a8ece472fe9015f20a87d6ed91d5b634",
+    "code": 0
+  }
+}

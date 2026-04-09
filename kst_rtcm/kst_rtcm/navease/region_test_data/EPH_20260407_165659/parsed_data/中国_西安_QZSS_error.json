@@ -1,0 +1,7 @@
+{
+  "region": "中国_西安",
+  "system": "QZSS",
+  "data_type": "eph",
+  "error": "No module named 'kst_rtcm'",
+  "file_size": 335
+}

@@ -1,0 +1,25 @@
+{
+  "region": "中东_阿布扎比",
+  "system": "QZSS",
+  "data_type": "eph",
+  "num_satellites": 1,
+  "total_epochs": 1,
+  "satellites": [
+    "J08"
+  ],
+  "sat_detail": {
+    "J": {
+      "J08": 1
+    }
+  },
+  "file_size": 67,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_153842\\parsed_data\\中东_阿布扎比_QZSS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_153842\\parsed_data\\中东_阿布扎比_QZSS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0001571774940558.bin?auth_key=1774943370-0-0-a09a2bbf1627d47b63d6fa3170d65284",
+    "code": 0
+  }
+}

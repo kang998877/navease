@@ -1,0 +1,29 @@
+{
+  "region": "中东_卡塔尔",
+  "system": "QZSS",
+  "data_type": "eph",
+  "num_satellites": 3,
+  "total_epochs": 3,
+  "satellites": [
+    "J03",
+    "J04",
+    "J08"
+  ],
+  "sat_detail": {
+    "J": {
+      "J03": 1,
+      "J04": 1,
+      "J08": 1
+    }
+  },
+  "file_size": 201,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260402_172733\\parsed_data\\中东_卡塔尔_QZSS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260402_172733\\parsed_data\\中东_卡塔尔_QZSS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010081775122071.bin?auth_key=1775122674-0-0-945df1fb95e3a83643c0b4e15918c7b5",
+    "code": 0
+  }
+}

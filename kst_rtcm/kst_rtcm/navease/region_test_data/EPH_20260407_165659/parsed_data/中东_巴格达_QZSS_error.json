@@ -1,0 +1,7 @@
+{
+  "region": "中东_巴格达",
+  "system": "QZSS",
+  "data_type": "eph",
+  "error": "No module named 'kst_rtcm'",
+  "file_size": 268
+}

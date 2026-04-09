@@ -1,0 +1,25 @@
+{
+  "region": "非洲_温得和克",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 1,
+  "total_epochs": 1,
+  "satellites": [
+    "G18"
+  ],
+  "sat_detail": {
+    "G": {
+      "G18": 1
+    }
+  },
+  "file_size": 67,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_163518\\parsed_data\\非洲_温得和克_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_163518\\parsed_data\\非洲_温得和克_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0004891774945832.bin?auth_key=1774946735-0-0-42264d1a8e1857f824598aedaab6bb25",
+    "code": 0
+  }
+}

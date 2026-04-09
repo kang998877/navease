@@ -1,0 +1,59 @@
+{
+  "region": "非洲_开罗",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 18,
+  "total_epochs": 18,
+  "satellites": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G06",
+    "G08",
+    "G10",
+    "G14",
+    "G16",
+    "G17",
+    "G19",
+    "G22",
+    "G24",
+    "G27",
+    "G28",
+    "G30",
+    "G31",
+    "G32"
+  ],
+  "sat_detail": {
+    "G": {
+      "G01": 1,
+      "G02": 1,
+      "G03": 1,
+      "G04": 1,
+      "G06": 1,
+      "G08": 1,
+      "G10": 1,
+      "G14": 1,
+      "G16": 1,
+      "G17": 1,
+      "G19": 1,
+      "G22": 1,
+      "G24": 1,
+      "G27": 1,
+      "G28": 1,
+      "G30": 1,
+      "G31": 1,
+      "G32": 1
+    }
+  },
+  "file_size": 1206,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_000000\\parsed_data\\非洲_开罗_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_000000\\parsed_data\\非洲_开罗_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008951775225118.bin?auth_key=1775232622-0-0-f5f68ce24c700a2d2f1e573558749e3b",
+    "code": 0
+  }
+}

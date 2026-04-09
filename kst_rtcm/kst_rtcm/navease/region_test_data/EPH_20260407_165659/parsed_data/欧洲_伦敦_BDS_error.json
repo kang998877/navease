@@ -1,0 +1,7 @@
+{
+  "region": "欧洲_伦敦",
+  "system": "BDS",
+  "data_type": "eph",
+  "error": "No module named 'kst_rtcm'",
+  "file_size": 2170
+}

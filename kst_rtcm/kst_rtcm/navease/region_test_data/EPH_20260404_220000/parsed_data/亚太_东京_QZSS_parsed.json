@@ -1,0 +1,33 @@
+{
+  "region": "亚太_东京",
+  "system": "QZSS",
+  "data_type": "eph",
+  "num_satellites": 5,
+  "total_epochs": 5,
+  "satellites": [
+    "J02",
+    "J03",
+    "J04",
+    "J07",
+    "J08"
+  ],
+  "sat_detail": {
+    "J": {
+      "J02": 1,
+      "J03": 1,
+      "J04": 1,
+      "J07": 1,
+      "J08": 1
+    }
+  },
+  "file_size": 335,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_220000\\parsed_data\\亚太_东京_QZSS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_220000\\parsed_data\\亚太_东京_QZSS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010061775307791.bin?auth_key=1775311810-0-0-7c7991a98bb4eedab89ed97ee62b48d2",
+    "code": 0
+  }
+}

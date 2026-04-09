@@ -1,0 +1,33 @@
+{
+  "region": "中国_海口",
+  "system": "QZSS",
+  "data_type": "eph",
+  "num_satellites": 5,
+  "total_epochs": 5,
+  "satellites": [
+    "J02",
+    "J03",
+    "J04",
+    "J07",
+    "J08"
+  ],
+  "sat_detail": {
+    "J": {
+      "J02": 1,
+      "J03": 1,
+      "J04": 1,
+      "J07": 1,
+      "J08": 1
+    }
+  },
+  "file_size": 335,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_200000\\parsed_data\\中国_海口_QZSS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_200000\\parsed_data\\中国_海口_QZSS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010041775300578.bin?auth_key=1775304608-0-0-0e9a8c9b9a6bda51f079faa04dc04256",
+    "code": 0
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "region": "中东_安曼",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 19,
+  "total_epochs": 19,
+  "satellites": [
+    "E02",
+    "E07",
+    "E08",
+    "E10",
+    "E12",
+    "E13",
+    "E14",
+    "E16",
+    "E19",
+    "E21",
+    "E25",
+    "E26",
+    "E27",
+    "E28",
+    "E29",
+    "E30",
+    "E31",
+    "E32",
+    "E33"
+  ],
+  "sat_detail": {
+    "E": {
+      "E02": 1,
+      "E07": 1,
+      "E08": 1,
+      "E10": 1,
+      "E12": 1,
+      "E13": 1,
+      "E14": 1,
+      "E16": 1,
+      "E19": 1,
+      "E21": 1,
+      "E25": 1,
+      "E26": 1,
+      "E27": 1,
+      "E28": 1,
+      "E29": 1,
+      "E30": 1,
+      "E31": 1,
+      "E32": 1,
+      "E33": 1
+    }
+  },
+  "file_size": 1311,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_020000\\parsed_data\\中东_安曼_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_020000\\parsed_data\\中东_安曼_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010071775411508.bin?auth_key=1775412616-0-0-e38b367cdf328aac149796ccb8fd9f76",
+    "code": 0
+  }
+}

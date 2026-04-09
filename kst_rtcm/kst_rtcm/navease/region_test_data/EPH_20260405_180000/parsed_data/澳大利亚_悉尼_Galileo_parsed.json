@@ -1,0 +1,57 @@
+{
+  "region": "澳大利亚_悉尼",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 17,
+  "total_epochs": 17,
+  "satellites": [
+    "E02",
+    "E03",
+    "E05",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E16",
+    "E18",
+    "E25",
+    "E30",
+    "E31",
+    "E32",
+    "E33",
+    "E34",
+    "E36"
+  ],
+  "sat_detail": {
+    "E": {
+      "E02": 1,
+      "E03": 1,
+      "E05": 1,
+      "E08": 1,
+      "E09": 1,
+      "E10": 1,
+      "E11": 1,
+      "E12": 1,
+      "E16": 1,
+      "E18": 1,
+      "E25": 1,
+      "E30": 1,
+      "E31": 1,
+      "E32": 1,
+      "E33": 1,
+      "E34": 1,
+      "E36": 1
+    }
+  },
+  "file_size": 1173,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_180000\\parsed_data\\澳大利亚_悉尼_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_180000\\parsed_data\\澳大利亚_悉尼_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010161775382943.bin?auth_key=1775383826-0-0-ce9854fdbcd54196aaadc98e1132495d",
+    "code": 0
+  }
+}

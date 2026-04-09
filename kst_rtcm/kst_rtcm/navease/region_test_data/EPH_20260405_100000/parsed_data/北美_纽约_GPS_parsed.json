@@ -1,0 +1,53 @@
+{
+  "region": "北美_纽约",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 15,
+  "total_epochs": 15,
+  "satellites": [
+    "G01",
+    "G02",
+    "G08",
+    "G10",
+    "G14",
+    "G15",
+    "G16",
+    "G18",
+    "G22",
+    "G23",
+    "G24",
+    "G27",
+    "G28",
+    "G30",
+    "G32"
+  ],
+  "sat_detail": {
+    "G": {
+      "G01": 1,
+      "G02": 1,
+      "G08": 1,
+      "G10": 1,
+      "G14": 1,
+      "G15": 1,
+      "G16": 1,
+      "G18": 1,
+      "G22": 1,
+      "G23": 1,
+      "G24": 1,
+      "G27": 1,
+      "G28": 1,
+      "G30": 1,
+      "G32": 1
+    }
+  },
+  "file_size": 1005,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_100000\\parsed_data\\北美_纽约_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_100000\\parsed_data\\北美_纽约_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0009071775349270.bin?auth_key=1775355021-0-0-b566fd1c4d89aa47d02a9b24a43c5925",
+    "code": 0
+  }
+}

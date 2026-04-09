@@ -1,0 +1,607 @@
+{
+  "C": {
+    "DELTA_QUANT": {
+      "sqrt_A": {
+        "bits": 21,
+        "lsb": 1e-07,
+        "signed": true
+      },
+      "e": {
+        "bits": 20,
+        "lsb": 2.5e-10,
+        "signed": true
+      },
+      "i0": {
+        "bits": 20,
+        "lsb": 2.5e-10,
+        "signed": true
+      },
+      "Omega0": {
+        "bits": 10,
+        "lsb": 1e-06,
+        "signed": true
+      },
+      "omega": {
+        "bits": 19,
+        "lsb": 5e-07,
+        "signed": true
+      },
+      "M0": {
+        "bits": 24,
+        "lsb": 1e-06,
+        "signed": true
+      },
+      "Delta_n": {
+        "bits": 19,
+        "lsb": 5e-15,
+        "signed": true
+      },
+      "Omegadot": {
+        "bits": 19,
+        "lsb": 5e-15,
+        "signed": true
+      },
+      "sqrt_A_dot": {
+        "bits": 14,
+        "lsb": 1e-09,
+        "signed": true
+      },
+      "Delta_n_dot": {
+        "bits": 16,
+        "lsb": 1e-17,
+        "signed": true
+      },
+      "IDOT": {
+        "bits": 18,
+        "lsb": 1.5e-14,
+        "signed": true
+      },
+      "Crs": {
+        "bits": 11,
+        "lsb": 1.0,
+        "signed": true
+      },
+      "Cuc": {
+        "bits": 14,
+        "lsb": 5e-09,
+        "signed": true
+      },
+      "Cus": {
+        "bits": 14,
+        "lsb": 5e-09,
+        "signed": true
+      },
+      "Cic": {
+        "bits": 11,
+        "lsb": 2e-09,
+        "signed": true
+      },
+      "Cis": {
+        "bits": 11,
+        "lsb": 2e-09,
+        "signed": true
+      },
+      "Crc": {
+        "bits": 11,
+        "lsb": 1.0,
+        "signed": true
+      }
+    },
+    "STATIC_QUANT": {
+      "af0": {
+        "bits": 26,
+        "lsb": 1.4901161193847656e-08,
+        "signed": true
+      },
+      "af1": {
+        "bits": 44,
+        "lsb": 5.684341886080802e-14,
+        "signed": true
+      },
+      "af2": {
+        "bits": 20,
+        "lsb": 8e-24,
+        "signed": true
+      },
+      "TGD1": {
+        "bits": 10,
+        "lsb": 9.313225746154785e-10,
+        "signed": true
+      },
+      "TGD2": {
+        "bits": 10,
+        "lsb": 9.313225746154785e-10,
+        "signed": true
+      },
+      "health": {
+        "bits": 1,
+        "lsb": 1,
+        "signed": false
+      }
+    }
+  },
+  "E": {
+    "DELTA_QUANT": {
+      "sqrt_A": {
+        "bits": 22,
+        "lsb": 1e-07,
+        "signed": true
+      },
+      "e": {
+        "bits": 20,
+        "lsb": 2.5e-10,
+        "signed": true
+      },
+      "i0": {
+        "bits": 20,
+        "lsb": 2.5e-10,
+        "signed": true
+      },
+      "Omega0": {
+        "bits": 10,
+        "lsb": 1e-06,
+        "signed": true
+      },
+      "omega": {
+        "bits": 20,
+        "lsb": 5e-07,
+        "signed": true
+      },
+      "M0": {
+        "bits": 22,
+        "lsb": 1e-06,
+        "signed": true
+      },
+      "Delta_n": {
+        "bits": 22,
+        "lsb": 5e-15,
+        "signed": true
+      },
+      "Omegadot": {
+        "bits": 22,
+        "lsb": 5e-15,
+        "signed": true
+      },
+      "sqrt_A_dot": {
+        "bits": 16,
+        "lsb": 1e-09,
+        "signed": true
+      },
+      "Delta_n_dot": {
+        "bits": 19,
+        "lsb": 1e-17,
+        "signed": true
+      },
+      "IDOT": {
+        "bits": 20,
+        "lsb": 1.5e-14,
+        "signed": true
+      },
+      "Crs": {
+        "bits": 11,
+        "lsb": 1.0,
+        "signed": true
+      },
+      "Cuc": {
+        "bits": 14,
+        "lsb": 5e-09,
+        "signed": true
+      },
+      "Cus": {
+        "bits": 15,
+        "lsb": 5e-09,
+        "signed": true
+      },
+      "Cic": {
+        "bits": 15,
+        "lsb": 2e-09,
+        "signed": true
+      },
+      "Cis": {
+        "bits": 15,
+        "lsb": 2e-09,
+        "signed": true
+      },
+      "Crc": {
+        "bits": 11,
+        "lsb": 1.0,
+        "signed": true
+      }
+    },
+    "STATIC_QUANT": {
+      "af0": {
+        "bits": 26,
+        "lsb": 1.4901161193847656e-08,
+        "signed": true
+      },
+      "af1": {
+        "bits": 44,
+        "lsb": 5.684341886080802e-14,
+        "signed": true
+      },
+      "af2": {
+        "bits": 20,
+        "lsb": 8e-24,
+        "signed": true
+      },
+      "TGD1": {
+        "bits": 10,
+        "lsb": 9.313225746154785e-10,
+        "signed": true
+      },
+      "TGD2": {
+        "bits": 10,
+        "lsb": 9.313225746154785e-10,
+        "signed": true
+      },
+      "health": {
+        "bits": 1,
+        "lsb": 1,
+        "signed": false
+      }
+    }
+  },
+  "G": {
+    "DELTA_QUANT": {
+      "sqrt_A": {
+        "bits": 19,
+        "lsb": 1e-07,
+        "signed": true
+      },
+      "e": {
+        "bits": 17,
+        "lsb": 2.5e-10,
+        "signed": true
+      },
+      "i0": {
+        "bits": 19,
+        "lsb": 2.5e-10,
+        "signed": true
+      },
+      "Omega0": {
+        "bits": 10,
+        "lsb": 1e-06,
+        "signed": true
+      },
+      "omega": {
+        "bits": 16,
+        "lsb": 5e-07,
+        "signed": true
+      },
+      "M0": {
+        "bits": 15,
+        "lsb": 1e-06,
+        "signed": true
+      },
+      "Delta_n": {
+        "bits": 19,
+        "lsb": 5e-15,
+        "signed": true
+      },
+      "Omegadot": {
+        "bits": 20,
+        "lsb": 5e-15,
+        "signed": true
+      },
+      "sqrt_A_dot": {
+        "bits": 13,
+        "lsb": 1e-09,
+        "signed": true
+      },
+      "Delta_n_dot": {
+        "bits": 16,
+        "lsb": 1e-17,
+        "signed": true
+      },
+      "IDOT": {
+        "bits": 17,
+        "lsb": 1.5e-14,
+        "signed": true
+      },
+      "Crs": {
+        "bits": 10,
+        "lsb": 1.0,
+        "signed": true
+      },
+      "Cuc": {
+        "bits": 12,
+        "lsb": 5e-09,
+        "signed": true
+      },
+      "Cus": {
+        "bits": 11,
+        "lsb": 5e-09,
+        "signed": true
+      },
+      "Cic": {
+        "bits": 12,
+        "lsb": 2e-09,
+        "signed": true
+      },
+      "Cis": {
+        "bits": 12,
+        "lsb": 2e-09,
+        "signed": true
+      },
+      "Crc": {
+        "bits": 10,
+        "lsb": 1.0,
+        "signed": true
+      }
+    },
+    "STATIC_QUANT": {
+      "af0": {
+        "bits": 26,
+        "lsb": 1.4901161193847656e-08,
+        "signed": true
+      },
+      "af1": {
+        "bits": 44,
+        "lsb": 5.684341886080802e-14,
+        "signed": true
+      },
+      "af2": {
+        "bits": 20,
+        "lsb": 8e-24,
+        "signed": true
+      },
+      "TGD1": {
+        "bits": 10,
+        "lsb": 9.313225746154785e-10,
+        "signed": true
+      },
+      "TGD2": {
+        "bits": 10,
+        "lsb": 9.313225746154785e-10,
+        "signed": true
+      },
+      "health": {
+        "bits": 1,
+        "lsb": 1,
+        "signed": false
+      }
+    }
+  },
+  "J": {
+    "DELTA_QUANT": {
+      "sqrt_A": {
+        "bits": 22,
+        "lsb": 1e-07,
+        "signed": true
+      },
+      "e": {
+        "bits": 21,
+        "lsb": 2.5e-10,
+        "signed": true
+      },
+      "i0": {
+        "bits": 20,
+        "lsb": 2.5e-10,
+        "signed": true
+      },
+      "Omega0": {
+        "bits": 10,
+        "lsb": 1e-06,
+        "signed": true
+      },
+      "omega": {
+        "bits": 14,
+        "lsb": 5e-07,
+        "signed": true
+      },
+      "M0": {
+        "bits": 13,
+        "lsb": 1e-06,
+        "signed": true
+      },
+      "Delta_n": {
+        "bits": 20,
+        "lsb": 5e-15,
+        "signed": true
+      },
+      "Omegadot": {
+        "bits": 21,
+        "lsb": 5e-15,
+        "signed": true
+      },
+      "sqrt_A_dot": {
+        "bits": 15,
+        "lsb": 1e-09,
+        "signed": true
+      },
+      "Delta_n_dot": {
+        "bits": 17,
+        "lsb": 1e-17,
+        "signed": true
+      },
+      "IDOT": {
+        "bits": 17,
+        "lsb": 1.5e-14,
+        "signed": true
+      },
+      "Crs": {
+        "bits": 13,
+        "lsb": 1.0,
+        "signed": true
+      },
+      "Cuc": {
+        "bits": 15,
+        "lsb": 5e-09,
+        "signed": true
+      },
+      "Cus": {
+        "bits": 14,
+        "lsb": 5e-09,
+        "signed": true
+      },
+      "Cic": {
+        "bits": 12,
+        "lsb": 2e-09,
+        "signed": true
+      },
+      "Cis": {
+        "bits": 12,
+        "lsb": 2e-09,
+        "signed": true
+      },
+      "Crc": {
+        "bits": 12,
+        "lsb": 1.0,
+        "signed": true
+      }
+    },
+    "STATIC_QUANT": {
+      "af0": {
+        "bits": 26,
+        "lsb": 1.4901161193847656e-08,
+        "signed": true
+      },
+      "af1": {
+        "bits": 44,
+        "lsb": 5.684341886080802e-14,
+        "signed": true
+      },
+      "af2": {
+        "bits": 20,
+        "lsb": 8e-24,
+        "signed": true
+      },
+      "TGD1": {
+        "bits": 10,
+        "lsb": 9.313225746154785e-10,
+        "signed": true
+      },
+      "TGD2": {
+        "bits": 10,
+        "lsb": 9.313225746154785e-10,
+        "signed": true
+      },
+      "health": {
+        "bits": 1,
+        "lsb": 1,
+        "signed": false
+      }
+    }
+  },
+  "R": {
+    "DELTA_QUANT": {
+      "sqrt_A": {
+        "bits": 18,
+        "lsb": 1e-07,
+        "signed": true
+      },
+      "e": {
+        "bits": 16,
+        "lsb": 2.5e-10,
+        "signed": true
+      },
+      "i0": {
+        "bits": 18,
+        "lsb": 2.5e-10,
+        "signed": true
+      },
+      "Omega0": {
+        "bits": 10,
+        "lsb": 1e-06,
+        "signed": true
+      },
+      "omega": {
+        "bits": 16,
+        "lsb": 5e-07,
+        "signed": true
+      },
+      "M0": {
+        "bits": 21,
+        "lsb": 1e-06,
+        "signed": true
+      },
+      "Delta_n": {
+        "bits": 18,
+        "lsb": 5e-15,
+        "signed": true
+      },
+      "Omegadot": {
+        "bits": 18,
+        "lsb": 5e-15,
+        "signed": true
+      },
+      "sqrt_A_dot": {
+        "bits": 12,
+        "lsb": 1e-09,
+        "signed": true
+      },
+      "Delta_n_dot": {
+        "bits": 15,
+        "lsb": 1e-17,
+        "signed": true
+      },
+      "IDOT": {
+        "bits": 17,
+        "lsb": 1.5e-14,
+        "signed": true
+      },
+      "Crs": {
+        "bits": 10,
+        "lsb": 1.0,
+        "signed": true
+      },
+      "Cuc": {
+        "bits": 11,
+        "lsb": 5e-09,
+        "signed": true
+      },
+      "Cus": {
+        "bits": 11,
+        "lsb": 5e-09,
+        "signed": true
+      },
+      "Cic": {
+        "bits": 11,
+        "lsb": 2e-09,
+        "signed": true
+      },
+      "Cis": {
+        "bits": 11,
+        "lsb": 2e-09,
+        "signed": true
+      },
+      "Crc": {
+        "bits": 10,
+        "lsb": 1.0,
+        "signed": true
+      }
+    },
+    "STATIC_QUANT": {
+      "af0": {
+        "bits": 26,
+        "lsb": 1.4901161193847656e-08,
+        "signed": true
+      },
+      "af1": {
+        "bits": 44,
+        "lsb": 5.684341886080802e-14,
+        "signed": true
+      },
+      "af2": {
+        "bits": 20,
+        "lsb": 8e-24,
+        "signed": true
+      },
+      "TGD1": {
+        "bits": 10,
+        "lsb": 9.313225746154785e-10,
+        "signed": true
+      },
+      "TGD2": {
+        "bits": 10,
+        "lsb": 9.313225746154785e-10,
+        "signed": true
+      },
+      "health": {
+        "bits": 1,
+        "lsb": 1,
+        "signed": false
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "region": "北美_丹佛",
+  "system": "BDS",
+  "data_type": "eph",
+  "num_satellites": 24,
+  "total_epochs": 24,
+  "satellites": [
+    "C01",
+    "C04",
+    "C06",
+    "C09",
+    "C16",
+    "C20",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C32",
+    "C33",
+    "C35",
+    "C36",
+    "C39",
+    "C41",
+    "C45",
+    "C46",
+    "C47",
+    "C48",
+    "C59"
+  ],
+  "sat_detail": {
+    "C": {
+      "C01": 1,
+      "C04": 1,
+      "C06": 1,
+      "C09": 1,
+      "C16": 1,
+      "C20": 1,
+      "C24": 1,
+      "C25": 1,
+      "C26": 1,
+      "C27": 1,
+      "C28": 1,
+      "C29": 1,
+      "C30": 1,
+      "C32": 1,
+      "C33": 1,
+      "C35": 1,
+      "C36": 1,
+      "C39": 1,
+      "C41": 1,
+      "C45": 1,
+      "C46": 1,
+      "C47": 1,
+      "C48": 1,
+      "C59": 1
+    }
+  },
+  "file_size": 1680,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_080000\\parsed_data\\北美_丹佛_BDS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_080000\\parsed_data\\北美_丹佛_BDS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008981775257292.bin?auth_key=1775261427-0-0-22953e25ad78cc04669c02e496b37dea",
+    "code": 0
+  }
+}

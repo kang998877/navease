@@ -1,0 +1,53 @@
+============================================================
+星历对比：Navease .eph vs BRDC00WRD RINEX
+============================================================
+  RINEX: D:\navease - 副本\kst_rtcm\kst_rtcm\navease\dl\TC-006-eph\1600-zc\BRDC00WRD_S_20260920000_01D_MN.rnx
+  你的:  dl/ 下全部 .eph 共 29 个文件
+
+  RINEX 中星历条数(GPS+BDS+GAL+QZSS): 2753
+
+  [序号] 文件名                               | 一致 | 不匹配 | 未找到 | 时间
+  --------------------------------------------------------------------
+  [1]     TC-006-eph_上海_bds_BDS_eph.eph          |   33 |    0 |      0 | 一致
+  [2]     TC-006-eph_东京_bds_BDS_eph.eph          |   31 |    0 |      0 | 一致
+  [3]     TC-006-eph_伦敦_bds_BDS_eph.eph          |   33 |    0 |      0 | 一致
+  [4]     TC-006-eph_北京_bds_BDS_eph.eph          |   33 |    0 |      0 | 一致
+  [5]     TC-006-eph_北极_bds_BDS_eph.eph          |   29 |    0 |      0 | 一致
+  [6]     TC-006-eph_北极_galileo_Galileo_eph.eph  |    7 |    0 |     11 | 一致
+  [7]     TC-006-eph_北极_gps_GPS_eph.eph          |   18 |    0 |      0 | 一致
+  [8]     TC-006-eph_北极_qzss_QZSS_eph.eph        |    4 |    0 |      0 | 一致
+  [9]     TC-006-eph_南极_bds_BDS_eph.eph          |   30 |    0 |      0 | 一致
+  [10]     TC-006-eph_南极_galileo_Galileo_eph.eph  |    6 |    0 |     10 | 一致
+  [11]     TC-006-eph_南极_gps_GPS_eph.eph          |   18 |    0 |      0 | 一致
+  [12]     TC-006-eph_南极_qzss_QZSS_eph.eph        |    3 |    0 |      0 | 一致
+  [13]     TC-006-eph_复活节岛附近_bds_BDS_eph.eph      |   48 |    0 |      0 | 一致
+  [14]     TC-006-eph_复活节岛附近_galileo_Galileo_eph.eph |   11 |    0 |     19 | 一致
+  [15]     TC-006-eph_复活节岛附近_gps_GPS_eph.eph      |   32 |    0 |      0 | 一致
+  [16]     TC-006-eph_复活节岛附近_qzss_QZSS_eph.eph    |    5 |    0 |      0 | 一致
+  [17]     TC-006-eph_大西洋公海_bds_BDS_eph.eph       |   48 |    0 |      0 | 一致
+  [18]     TC-006-eph_大西洋公海_galileo_Galileo_eph.eph |   11 |    0 |     19 | 一致
+  [19]     TC-006-eph_大西洋公海_gps_GPS_eph.eph       |   32 |    0 |      0 | 一致
+  [20]     TC-006-eph_大西洋公海_qzss_QZSS_eph.eph     |    5 |    0 |      0 | 一致
+  [21]     TC-006-eph_太平洋公海_bds_BDS_eph.eph       |   48 |    0 |      0 | 一致
+  [22]     TC-006-eph_太平洋公海_galileo_Galileo_eph.eph |   11 |    0 |     19 | 一致
+  [23]     TC-006-eph_太平洋公海_gps_GPS_eph.eph       |   32 |    0 |      0 | 一致
+  [24]     TC-006-eph_太平洋公海_qzss_QZSS_eph.eph     |    5 |    0 |      0 | 一致
+  [25]     TC-006-eph_纽约_bds_BDS_eph.eph          |   25 |    0 |      0 | 一致
+  [26]     TC-006-eph_马尔代夫附近_bds_BDS_eph.eph      |   48 |    0 |      0 | 一致
+  [27]     TC-006-eph_马尔代夫附近_galileo_Galileo_eph.eph |   11 |    0 |     19 | 一致
+  [28]     TC-006-eph_马尔代夫附近_gps_GPS_eph.eph      |   32 |    0 |      0 | 一致
+  [29]     TC-006-eph_马尔代夫附近_qzss_QZSS_eph.eph    |    5 |    0 |      0 | 一致
+  --------------------------------------------------------------------
+
+结论
+------------------------------------------------------------
+  各文件统计
+  系统          一致    不匹配  未找到
+  --------------------------------------------
+  BDS            全部       0        0
+  GPS            全部       0        0
+  Galileo        57       0        97
+  QZSS           全部       0        0
+  --------------------------------------------
+  29 个文件中：一致 共 654 条，不匹配 0 条，未找到 97 条。各字段最大绝对差已写入报告末尾。
+============================================================

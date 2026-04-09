@@ -1,0 +1,57 @@
+{
+  "region": "中国_北京",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 17,
+  "total_epochs": 17,
+  "satellites": [
+    "G05",
+    "G06",
+    "G09",
+    "G11",
+    "G12",
+    "G13",
+    "G15",
+    "G18",
+    "G20",
+    "G21",
+    "G23",
+    "G24",
+    "G25",
+    "G26",
+    "G28",
+    "G29",
+    "G31"
+  ],
+  "sat_detail": {
+    "G": {
+      "G05": 1,
+      "G06": 1,
+      "G09": 1,
+      "G11": 1,
+      "G12": 1,
+      "G13": 1,
+      "G15": 1,
+      "G18": 1,
+      "G20": 1,
+      "G21": 1,
+      "G23": 1,
+      "G24": 1,
+      "G25": 1,
+      "G26": 1,
+      "G28": 1,
+      "G29": 1,
+      "G31": 1
+    }
+  },
+  "file_size": 1139,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_162557\\parsed_data\\中国_北京_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_162557\\parsed_data\\中国_北京_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0000991774944042.bin?auth_key=1774946157-0-0-88166cec9379966718c1048af9c67131",
+    "code": 0
+  }
+}

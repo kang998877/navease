@@ -1,0 +1,61 @@
+{
+  "region": "中东_巴林",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 19,
+  "total_epochs": 19,
+  "satellites": [
+    "G02",
+    "G05",
+    "G07",
+    "G08",
+    "G10",
+    "G11",
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G17",
+    "G18",
+    "G19",
+    "G20",
+    "G21",
+    "G22",
+    "G23",
+    "G24",
+    "G30"
+  ],
+  "sat_detail": {
+    "G": {
+      "G02": 1,
+      "G05": 1,
+      "G07": 1,
+      "G08": 1,
+      "G10": 1,
+      "G11": 1,
+      "G12": 1,
+      "G13": 1,
+      "G14": 1,
+      "G15": 1,
+      "G17": 1,
+      "G18": 1,
+      "G19": 1,
+      "G20": 1,
+      "G21": 1,
+      "G22": 1,
+      "G23": 1,
+      "G24": 1,
+      "G30": 1
+    }
+  },
+  "file_size": 1273,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_100000\\parsed_data\\中东_巴林_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_100000\\parsed_data\\中东_巴林_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008951775260901.bin?auth_key=1775268613-0-0-455913614cc2ea4422c0bd62e05a82be",
+    "code": 0
+  }
+}

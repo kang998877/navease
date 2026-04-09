@@ -1,0 +1,63 @@
+{
+  "region": "中东_卡塔尔",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 20,
+  "total_epochs": 20,
+  "satellites": [
+    "E02",
+    "E03",
+    "E07",
+    "E08",
+    "E10",
+    "E11",
+    "E12",
+    "E15",
+    "E18",
+    "E19",
+    "E21",
+    "E26",
+    "E27",
+    "E28",
+    "E29",
+    "E30",
+    "E32",
+    "E33",
+    "E34",
+    "E36"
+  ],
+  "sat_detail": {
+    "E": {
+      "E02": 1,
+      "E03": 1,
+      "E07": 1,
+      "E08": 1,
+      "E10": 1,
+      "E11": 1,
+      "E12": 1,
+      "E15": 1,
+      "E18": 1,
+      "E19": 1,
+      "E21": 1,
+      "E26": 1,
+      "E27": 1,
+      "E28": 1,
+      "E29": 1,
+      "E30": 1,
+      "E32": 1,
+      "E33": 1,
+      "E34": 1,
+      "E36": 1
+    }
+  },
+  "file_size": 1380,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_100000\\parsed_data\\中东_卡塔尔_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_100000\\parsed_data\\中东_卡塔尔_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010071775267512.bin?auth_key=1775268614-0-0-4516d6009cf91b29952b0adb3bceb4d5",
+    "code": 0
+  }
+}

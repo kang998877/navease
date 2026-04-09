@@ -1,0 +1,59 @@
+{
+  "region": "北美_休斯顿",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 18,
+  "total_epochs": 18,
+  "satellites": [
+    "E02",
+    "E03",
+    "E07",
+    "E08",
+    "E10",
+    "E11",
+    "E12",
+    "E15",
+    "E16",
+    "E18",
+    "E19",
+    "E25",
+    "E27",
+    "E29",
+    "E30",
+    "E32",
+    "E34",
+    "E36"
+  ],
+  "sat_detail": {
+    "E": {
+      "E02": 1,
+      "E03": 1,
+      "E07": 1,
+      "E08": 1,
+      "E10": 1,
+      "E11": 1,
+      "E12": 1,
+      "E15": 1,
+      "E16": 1,
+      "E18": 1,
+      "E19": 1,
+      "E25": 1,
+      "E27": 1,
+      "E29": 1,
+      "E30": 1,
+      "E32": 1,
+      "E34": 1,
+      "E36": 1
+    }
+  },
+  "file_size": 1242,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_000000\\parsed_data\\北美_休斯顿_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_000000\\parsed_data\\北美_休斯顿_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010111775318310.bin?auth_key=1775319028-0-0-52a31c0e62affebccb23d4f38db11ad5",
+    "code": 0
+  }
+}

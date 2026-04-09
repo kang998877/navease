@@ -1,0 +1,67 @@
+{
+  "region": "北美_旧金山",
+  "system": "BDS",
+  "data_type": "eph",
+  "num_satellites": 22,
+  "total_epochs": 22,
+  "satellites": [
+    "C04",
+    "C06",
+    "C09",
+    "C11",
+    "C12",
+    "C16",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C29",
+    "C34",
+    "C35",
+    "C39",
+    "C43",
+    "C44",
+    "C48",
+    "C50"
+  ],
+  "sat_detail": {
+    "C": {
+      "C04": 1,
+      "C06": 1,
+      "C09": 1,
+      "C11": 1,
+      "C12": 1,
+      "C16": 1,
+      "C19": 1,
+      "C20": 1,
+      "C21": 1,
+      "C22": 1,
+      "C23": 1,
+      "C24": 1,
+      "C25": 1,
+      "C26": 1,
+      "C29": 1,
+      "C34": 1,
+      "C35": 1,
+      "C39": 1,
+      "C43": 1,
+      "C44": 1,
+      "C48": 1,
+      "C50": 1
+    }
+  },
+  "file_size": 1540,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260401_163221\\parsed_data\\北美_旧金山_BDS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260401_163221\\parsed_data\\北美_旧金山_BDS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0004951774994676.bin?auth_key=1775032971-0-0-e6d381a4282afab5fd76a72d32b98066",
+    "code": 0
+  }
+}

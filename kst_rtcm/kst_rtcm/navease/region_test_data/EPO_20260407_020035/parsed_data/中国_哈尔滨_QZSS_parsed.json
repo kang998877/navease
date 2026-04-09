@@ -1,0 +1,23 @@
+{
+  "region": "中国_哈尔滨",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010201775494776.bin?auth_key=1775499043-0-0-de6f6de02a9a7be84cd43454fc91b62e",
+    "code": 0
+  }
+}

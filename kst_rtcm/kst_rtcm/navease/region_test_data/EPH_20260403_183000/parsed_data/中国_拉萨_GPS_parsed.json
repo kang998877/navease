@@ -1,0 +1,57 @@
+{
+  "region": "中国_拉萨",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 17,
+  "total_epochs": 17,
+  "satellites": [
+    "G05",
+    "G10",
+    "G12",
+    "G13",
+    "G15",
+    "G16",
+    "G18",
+    "G20",
+    "G21",
+    "G23",
+    "G24",
+    "G25",
+    "G26",
+    "G27",
+    "G29",
+    "G30",
+    "G32"
+  ],
+  "sat_detail": {
+    "G": {
+      "G05": 1,
+      "G10": 1,
+      "G12": 1,
+      "G13": 1,
+      "G15": 1,
+      "G16": 1,
+      "G18": 1,
+      "G20": 1,
+      "G21": 1,
+      "G23": 1,
+      "G24": 1,
+      "G25": 1,
+      "G26": 1,
+      "G27": 1,
+      "G29": 1,
+      "G30": 1,
+      "G32": 1
+    }
+  },
+  "file_size": 1139,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260403_183000\\parsed_data\\中国_拉萨_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260403_183000\\parsed_data\\中国_拉萨_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008711775210670.bin?auth_key=1775212805-0-0-3d2fc7162341aa8a6a2a096da6a3a3d3",
+    "code": 0
+  }
+}

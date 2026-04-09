@@ -1,0 +1,23 @@
+{
+  "region": "中国_西安",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010201775355798.bin?auth_key=1775362256-0-0-3978b2801c43b4b261eee6699922445e",
+    "code": 0
+  }
+}

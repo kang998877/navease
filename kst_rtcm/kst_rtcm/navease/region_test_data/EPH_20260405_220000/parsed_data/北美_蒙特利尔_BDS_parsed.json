@@ -1,0 +1,65 @@
+{
+  "region": "北美_蒙特利尔",
+  "system": "BDS",
+  "data_type": "eph",
+  "num_satellites": 21,
+  "total_epochs": 21,
+  "satellites": [
+    "C01",
+    "C04",
+    "C08",
+    "C13",
+    "C14",
+    "C21",
+    "C22",
+    "C24",
+    "C26",
+    "C29",
+    "C30",
+    "C33",
+    "C35",
+    "C36",
+    "C38",
+    "C41",
+    "C42",
+    "C44",
+    "C45",
+    "C47",
+    "C50"
+  ],
+  "sat_detail": {
+    "C": {
+      "C01": 1,
+      "C04": 1,
+      "C08": 1,
+      "C13": 1,
+      "C14": 1,
+      "C21": 1,
+      "C22": 1,
+      "C24": 1,
+      "C26": 1,
+      "C29": 1,
+      "C30": 1,
+      "C33": 1,
+      "C35": 1,
+      "C36": 1,
+      "C38": 1,
+      "C41": 1,
+      "C42": 1,
+      "C44": 1,
+      "C45": 1,
+      "C47": 1,
+      "C50": 1
+    }
+  },
+  "file_size": 1470,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_220000\\parsed_data\\北美_蒙特利尔_BDS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_220000\\parsed_data\\北美_蒙特利尔_BDS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008981775394074.bin?auth_key=1775398224-0-0-a0f94c422aa92a90d6e1b90b009b4587",
+    "code": 0
+  }
+}

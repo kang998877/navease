@@ -1,0 +1,23 @@
+{
+  "region": "非洲_开罗",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010261775518947.bin?auth_key=1775527872-0-0-7b2702b95f8ae38350d111395d72dd45",
+    "code": 0
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "region": "非洲_开罗",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 17,
+  "total_epochs": 17,
+  "satellites": [
+    "E02",
+    "E03",
+    "E05",
+    "E07",
+    "E08",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E18",
+    "E25",
+    "E26",
+    "E29",
+    "E30",
+    "E32",
+    "E33",
+    "E34"
+  ],
+  "sat_detail": {
+    "E": {
+      "E02": 1,
+      "E03": 1,
+      "E05": 1,
+      "E07": 1,
+      "E08": 1,
+      "E13": 1,
+      "E14": 1,
+      "E15": 1,
+      "E16": 1,
+      "E18": 1,
+      "E25": 1,
+      "E26": 1,
+      "E29": 1,
+      "E30": 1,
+      "E32": 1,
+      "E33": 1,
+      "E34": 1
+    }
+  },
+  "file_size": 1173,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_060000\\parsed_data\\非洲_开罗_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_060000\\parsed_data\\非洲_开罗_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010071775253381.bin?auth_key=1775254221-0-0-c4bc402972991fe6347256f5add91bce",
+    "code": 0
+  }
+}

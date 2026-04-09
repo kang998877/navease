@@ -1,0 +1,33 @@
+{
+  "region": "中国_拉萨",
+  "system": "QZSS",
+  "data_type": "eph",
+  "num_satellites": 5,
+  "total_epochs": 5,
+  "satellites": [
+    "J02",
+    "J03",
+    "J04",
+    "J07",
+    "J08"
+  ],
+  "sat_detail": {
+    "J": {
+      "J02": 1,
+      "J03": 1,
+      "J04": 1,
+      "J07": 1,
+      "J08": 1
+    }
+  },
+  "file_size": 335,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_100757\\parsed_data\\中国_拉萨_QZSS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_100757\\parsed_data\\中国_拉萨_QZSS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0001071774922632.bin?auth_key=1774923482-0-0-be0b179ee7995cb639d30b5fd13aaa9a",
+    "code": 0
+  }
+}

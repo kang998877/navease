@@ -1,0 +1,59 @@
+{
+  "region": "中国_西安",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 18,
+  "total_epochs": 18,
+  "satellites": [
+    "G01",
+    "G03",
+    "G05",
+    "G06",
+    "G11",
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G17",
+    "G19",
+    "G20",
+    "G21",
+    "G22",
+    "G24",
+    "G25",
+    "G30",
+    "G32"
+  ],
+  "sat_detail": {
+    "G": {
+      "G01": 1,
+      "G03": 1,
+      "G05": 1,
+      "G06": 1,
+      "G11": 1,
+      "G12": 1,
+      "G13": 1,
+      "G14": 1,
+      "G15": 1,
+      "G17": 1,
+      "G19": 1,
+      "G20": 1,
+      "G21": 1,
+      "G22": 1,
+      "G24": 1,
+      "G25": 1,
+      "G30": 1,
+      "G32": 1
+    }
+  },
+  "file_size": 1206,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260407_120000\\parsed_data\\中国_西安_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260407_120000\\parsed_data\\中国_西安_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008711775529952.bin?auth_key=1775535007-0-0-aa852c6433a6cc7c273f73ffd1128c6a",
+    "code": 0
+  }
+}

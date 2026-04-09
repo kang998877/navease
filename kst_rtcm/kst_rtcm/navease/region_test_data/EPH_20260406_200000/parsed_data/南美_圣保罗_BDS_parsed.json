@@ -1,0 +1,57 @@
+{
+  "region": "南美_圣保罗",
+  "system": "BDS",
+  "data_type": "eph",
+  "num_satellites": 17,
+  "total_epochs": 17,
+  "satellites": [
+    "C19",
+    "C20",
+    "C22",
+    "C23",
+    "C25",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C32",
+    "C35",
+    "C36",
+    "C37",
+    "C41",
+    "C46",
+    "C47",
+    "C48"
+  ],
+  "sat_detail": {
+    "C": {
+      "C19": 1,
+      "C20": 1,
+      "C22": 1,
+      "C23": 1,
+      "C25": 1,
+      "C27": 1,
+      "C28": 1,
+      "C29": 1,
+      "C30": 1,
+      "C32": 1,
+      "C35": 1,
+      "C36": 1,
+      "C37": 1,
+      "C41": 1,
+      "C46": 1,
+      "C47": 1,
+      "C48": 1
+    }
+  },
+  "file_size": 1190,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_200000\\parsed_data\\南美_圣保罗_BDS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_200000\\parsed_data\\南美_圣保罗_BDS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0009101775473431.bin?auth_key=1775477429-0-0-22145006c2547c4dbde64bc277e4ec7e",
+    "code": 0
+  }
+}

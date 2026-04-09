@@ -1,0 +1,23 @@
+{
+  "region": "北美_丹佛",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010321775122820.bin?auth_key=1775123425-0-0-b67ccfc51bd3a8d2af800f4886790bad",
+    "code": 0
+  }
+}

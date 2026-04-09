@@ -1,0 +1,55 @@
+{
+  "region": "中国_哈尔滨",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 16,
+  "total_epochs": 16,
+  "satellites": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G11",
+    "G16",
+    "G26",
+    "G27",
+    "G28",
+    "G29",
+    "G31",
+    "G32"
+  ],
+  "sat_detail": {
+    "G": {
+      "G01": 1,
+      "G02": 1,
+      "G03": 1,
+      "G04": 1,
+      "G06": 1,
+      "G07": 1,
+      "G08": 1,
+      "G09": 1,
+      "G11": 1,
+      "G16": 1,
+      "G26": 1,
+      "G27": 1,
+      "G28": 1,
+      "G29": 1,
+      "G31": 1,
+      "G32": 1
+    }
+  },
+  "file_size": 1072,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_040000\\parsed_data\\中国_哈尔滨_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_040000\\parsed_data\\中国_哈尔滨_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008711775239248.bin?auth_key=1775247007-0-0-de38b2d0e37c66588e1f65ba202a14ca",
+    "code": 0
+  }
+}

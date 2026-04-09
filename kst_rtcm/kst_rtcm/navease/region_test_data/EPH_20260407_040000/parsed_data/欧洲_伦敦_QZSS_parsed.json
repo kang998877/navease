@@ -1,0 +1,31 @@
+{
+  "region": "欧洲_伦敦",
+  "system": "QZSS",
+  "data_type": "eph",
+  "num_satellites": 4,
+  "total_epochs": 4,
+  "satellites": [
+    "J02",
+    "J04",
+    "J07",
+    "J08"
+  ],
+  "sat_detail": {
+    "J": {
+      "J02": 1,
+      "J04": 1,
+      "J07": 1,
+      "J08": 1
+    }
+  },
+  "file_size": 268,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260407_040000\\parsed_data\\欧洲_伦敦_QZSS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260407_040000\\parsed_data\\欧洲_伦敦_QZSS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010081775502284.bin?auth_key=1775506217-0-0-8a85345f8b201621e9a460275e194e56",
+    "code": 0
+  }
+}

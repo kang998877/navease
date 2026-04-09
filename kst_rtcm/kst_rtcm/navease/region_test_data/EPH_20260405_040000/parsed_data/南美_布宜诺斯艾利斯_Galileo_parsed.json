@@ -1,0 +1,55 @@
+{
+  "region": "南美_布宜诺斯艾利斯",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 16,
+  "total_epochs": 16,
+  "satellites": [
+    "E02",
+    "E03",
+    "E05",
+    "E07",
+    "E08",
+    "E11",
+    "E13",
+    "E15",
+    "E16",
+    "E18",
+    "E25",
+    "E27",
+    "E30",
+    "E32",
+    "E34",
+    "E36"
+  ],
+  "sat_detail": {
+    "E": {
+      "E02": 1,
+      "E03": 1,
+      "E05": 1,
+      "E07": 1,
+      "E08": 1,
+      "E11": 1,
+      "E13": 1,
+      "E15": 1,
+      "E16": 1,
+      "E18": 1,
+      "E25": 1,
+      "E27": 1,
+      "E30": 1,
+      "E32": 1,
+      "E34": 1,
+      "E36": 1
+    }
+  },
+  "file_size": 1104,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_040000\\parsed_data\\南美_布宜诺斯艾利斯_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_040000\\parsed_data\\南美_布宜诺斯艾利斯_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010131775332738.bin?auth_key=1775333431-0-0-b7d3bdaaccd81f762a9a26bd4d712a91",
+    "code": 0
+  }
+}

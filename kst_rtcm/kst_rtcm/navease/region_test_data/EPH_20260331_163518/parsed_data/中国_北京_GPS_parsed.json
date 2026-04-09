@@ -1,0 +1,25 @@
+{
+  "region": "中国_北京",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 1,
+  "total_epochs": 1,
+  "satellites": [
+    "G18"
+  ],
+  "sat_detail": {
+    "G": {
+      "G18": 1
+    }
+  },
+  "file_size": 67,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_163518\\parsed_data\\中国_北京_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_163518\\parsed_data\\中国_北京_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0000991774945832.bin?auth_key=1774946719-0-0-e3ce0d059581d749fb1e631c4989f407",
+    "code": 0
+  }
+}

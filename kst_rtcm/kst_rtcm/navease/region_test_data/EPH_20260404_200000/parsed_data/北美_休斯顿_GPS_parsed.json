@@ -1,0 +1,63 @@
+{
+  "region": "北美_休斯顿",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 20,
+  "total_epochs": 20,
+  "satellites": [
+    "G01",
+    "G02",
+    "G04",
+    "G05",
+    "G07",
+    "G08",
+    "G09",
+    "G13",
+    "G14",
+    "G15",
+    "G17",
+    "G18",
+    "G19",
+    "G20",
+    "G21",
+    "G22",
+    "G23",
+    "G24",
+    "G27",
+    "G30"
+  ],
+  "sat_detail": {
+    "G": {
+      "G01": 1,
+      "G02": 1,
+      "G04": 1,
+      "G05": 1,
+      "G07": 1,
+      "G08": 1,
+      "G09": 1,
+      "G13": 1,
+      "G14": 1,
+      "G15": 1,
+      "G17": 1,
+      "G18": 1,
+      "G19": 1,
+      "G20": 1,
+      "G21": 1,
+      "G22": 1,
+      "G23": 1,
+      "G24": 1,
+      "G27": 1,
+      "G30": 1
+    }
+  },
+  "file_size": 1340,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_200000\\parsed_data\\北美_休斯顿_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260404_200000\\parsed_data\\北美_休斯顿_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0009071775298773.bin?auth_key=1775304627-0-0-3092efe9d736dfe1b9e273a88da1494f",
+    "code": 0
+  }
+}

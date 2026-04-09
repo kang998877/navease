@@ -1,0 +1,23 @@
+{
+  "region": "澳大利亚_墨尔本",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010381775367875.bin?auth_key=1775369491-0-0-0e44a2f2b66bfd4a1ad7d13f21a10616",
+    "code": 0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "region": "北美_纽约",
+  "system": "QZSS",
+  "data_type": "eph",
+  "num_satellites": 2,
+  "total_epochs": 2,
+  "satellites": [
+    "J04",
+    "J07"
+  ],
+  "sat_detail": {
+    "J": {
+      "J04": 1,
+      "J07": 1
+    }
+  },
+  "file_size": 134,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_220000\\parsed_data\\北美_纽约_QZSS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_220000\\parsed_data\\北美_纽约_QZSS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010121775394074.bin?auth_key=1775398221-0-0-d31441deb72be6a4aa82b15f0ed4bb79",
+    "code": 0
+  }
+}

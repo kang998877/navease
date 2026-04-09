@@ -1,0 +1,65 @@
+{
+  "region": "中东_阿布扎比",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 21,
+  "total_epochs": 21,
+  "satellites": [
+    "G02",
+    "G04",
+    "G05",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G13",
+    "G15",
+    "G16",
+    "G18",
+    "G20",
+    "G23",
+    "G25",
+    "G26",
+    "G27",
+    "G28",
+    "G29",
+    "G30",
+    "G31",
+    "G32"
+  ],
+  "sat_detail": {
+    "G": {
+      "G02": 1,
+      "G04": 1,
+      "G05": 1,
+      "G07": 1,
+      "G08": 1,
+      "G09": 1,
+      "G10": 1,
+      "G13": 1,
+      "G15": 1,
+      "G16": 1,
+      "G18": 1,
+      "G20": 1,
+      "G23": 1,
+      "G25": 1,
+      "G26": 1,
+      "G27": 1,
+      "G28": 1,
+      "G29": 1,
+      "G30": 1,
+      "G31": 1,
+      "G32": 1
+    }
+  },
+  "file_size": 1407,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_180000\\parsed_data\\中东_阿布扎比_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_180000\\parsed_data\\中东_阿布扎比_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008951775382343.bin?auth_key=1775383810-0-0-f420e1f2bdebc26a411bfc82d37223b0",
+    "code": 0
+  }
+}

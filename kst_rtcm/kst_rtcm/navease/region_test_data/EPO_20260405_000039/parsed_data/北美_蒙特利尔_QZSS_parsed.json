@@ -1,0 +1,23 @@
+{
+  "region": "北美_蒙特利尔",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010321775313441.bin?auth_key=1775319082-0-0-ad4cf5d70190b44c621ee5c5f6690b42",
+    "code": 0
+  }
+}

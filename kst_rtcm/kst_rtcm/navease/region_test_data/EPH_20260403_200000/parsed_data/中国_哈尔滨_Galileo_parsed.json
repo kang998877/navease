@@ -1,0 +1,55 @@
+{
+  "region": "中国_哈尔滨",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 16,
+  "total_epochs": 16,
+  "satellites": [
+    "E02",
+    "E04",
+    "E06",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E14",
+    "E16",
+    "E19",
+    "E25",
+    "E28",
+    "E29",
+    "E31",
+    "E33",
+    "E36"
+  ],
+  "sat_detail": {
+    "E": {
+      "E02": 1,
+      "E04": 1,
+      "E06": 1,
+      "E09": 1,
+      "E10": 1,
+      "E11": 1,
+      "E12": 1,
+      "E14": 1,
+      "E16": 1,
+      "E19": 1,
+      "E25": 1,
+      "E28": 1,
+      "E29": 1,
+      "E31": 1,
+      "E33": 1,
+      "E36": 1
+    }
+  },
+  "file_size": 1104,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260403_200000\\parsed_data\\中国_哈尔滨_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260403_200000\\parsed_data\\中国_哈尔滨_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010031775217288.bin?auth_key=1775218208-0-0-1c46b9c13a9c7914439531774b01ee20",
+    "code": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "region": "中国_拉萨",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010201775301365.bin?auth_key=1775304644-0-0-1513f290ae63d2c9de33df91b223df88",
+    "code": 0
+  }
+}

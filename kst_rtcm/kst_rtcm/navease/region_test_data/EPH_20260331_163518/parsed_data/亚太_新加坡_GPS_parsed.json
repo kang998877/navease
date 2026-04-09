@@ -1,0 +1,25 @@
+{
+  "region": "亚太_新加坡",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 1,
+  "total_epochs": 1,
+  "satellites": [
+    "G18"
+  ],
+  "sat_detail": {
+    "G": {
+      "G18": 1
+    }
+  },
+  "file_size": 67,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_163518\\parsed_data\\亚太_新加坡_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260331_163518\\parsed_data\\亚太_新加坡_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0001971774945832.bin?auth_key=1774946725-0-0-62f70240d9b26e8bec27073334248622",
+    "code": 0
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "region": "中国_上海",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 19,
+  "total_epochs": 19,
+  "satellites": [
+    "E02",
+    "E04",
+    "E05",
+    "E06",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E16",
+    "E18",
+    "E19",
+    "E25",
+    "E27",
+    "E28",
+    "E30",
+    "E31",
+    "E33",
+    "E34",
+    "E36"
+  ],
+  "sat_detail": {
+    "E": {
+      "E02": 1,
+      "E04": 1,
+      "E05": 1,
+      "E06": 1,
+      "E09": 1,
+      "E10": 1,
+      "E11": 1,
+      "E12": 1,
+      "E16": 1,
+      "E18": 1,
+      "E19": 1,
+      "E25": 1,
+      "E27": 1,
+      "E28": 1,
+      "E30": 1,
+      "E31": 1,
+      "E33": 1,
+      "E34": 1,
+      "E36": 1
+    }
+  },
+  "file_size": 1311,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_200000\\parsed_data\\中国_上海_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_200000\\parsed_data\\中国_上海_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010031775476438.bin?auth_key=1775477405-0-0-dc6b3393cca280b9cb84388aa7fb48f0",
+    "code": 0
+  }
+}

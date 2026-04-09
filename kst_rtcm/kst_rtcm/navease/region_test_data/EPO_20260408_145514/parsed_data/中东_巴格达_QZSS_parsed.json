@@ -1,0 +1,23 @@
+{
+  "region": "中东_巴格达",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010261775622195.bin?auth_key=1775631992-0-0-06d6c7b7e1c92a1267d4417e645c22a5",
+    "code": 0
+  }
+}

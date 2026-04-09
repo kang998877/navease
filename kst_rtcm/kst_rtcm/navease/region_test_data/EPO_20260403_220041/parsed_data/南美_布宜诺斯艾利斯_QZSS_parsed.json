@@ -1,0 +1,23 @@
+{
+  "region": "南美_布宜诺斯艾利斯",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010351775213763.bin?auth_key=1775225490-0-0-f217273ea0fa93076a24f8a50bb000e7",
+    "code": 0
+  }
+}

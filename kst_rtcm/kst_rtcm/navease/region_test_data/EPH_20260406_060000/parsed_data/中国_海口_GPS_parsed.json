@@ -1,0 +1,59 @@
+{
+  "region": "中国_海口",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 18,
+  "total_epochs": 18,
+  "satellites": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G11",
+    "G14",
+    "G16",
+    "G18",
+    "G21",
+    "G26",
+    "G27",
+    "G28",
+    "G30",
+    "G31"
+  ],
+  "sat_detail": {
+    "G": {
+      "G01": 1,
+      "G02": 1,
+      "G03": 1,
+      "G04": 1,
+      "G06": 1,
+      "G07": 1,
+      "G08": 1,
+      "G09": 1,
+      "G11": 1,
+      "G14": 1,
+      "G16": 1,
+      "G18": 1,
+      "G21": 1,
+      "G26": 1,
+      "G27": 1,
+      "G28": 1,
+      "G30": 1,
+      "G31": 1
+    }
+  },
+  "file_size": 1206,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_060000\\parsed_data\\中国_海口_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_060000\\parsed_data\\中国_海口_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008711775419322.bin?auth_key=1775427005-0-0-a66ff5628af40c5397b04f91a84107eb",
+    "code": 0
+  }
+}

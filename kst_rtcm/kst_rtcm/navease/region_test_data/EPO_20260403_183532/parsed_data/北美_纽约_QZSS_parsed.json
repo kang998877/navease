@@ -1,0 +1,23 @@
+{
+  "region": "北美_纽约",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010321775204671.bin?auth_key=1775213161-0-0-1e97d9d599f99f0c2f549c1e992f7e0e",
+    "code": 0
+  }
+}

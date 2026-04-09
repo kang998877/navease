@@ -1,0 +1,55 @@
+{
+  "region": "中国_拉萨",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 16,
+  "total_epochs": 16,
+  "satellites": [
+    "E04",
+    "E06",
+    "E07",
+    "E13",
+    "E14",
+    "E15",
+    "E19",
+    "E21",
+    "E23",
+    "E26",
+    "E27",
+    "E29",
+    "E30",
+    "E31",
+    "E33",
+    "E34"
+  ],
+  "sat_detail": {
+    "E": {
+      "E04": 1,
+      "E06": 1,
+      "E07": 1,
+      "E13": 1,
+      "E14": 1,
+      "E15": 1,
+      "E19": 1,
+      "E21": 1,
+      "E23": 1,
+      "E26": 1,
+      "E27": 1,
+      "E29": 1,
+      "E30": 1,
+      "E31": 1,
+      "E33": 1,
+      "E34": 1
+    }
+  },
+  "file_size": 1104,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_080000\\parsed_data\\中国_拉萨_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_080000\\parsed_data\\中国_拉萨_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010031775433147.bin?auth_key=1775434206-0-0-13439e009704baa3b61b26c7cf3d30e3",
+    "code": 0
+  }
+}

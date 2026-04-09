@@ -1,0 +1,61 @@
+{
+  "region": "澳大利亚_悉尼",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 19,
+  "total_epochs": 19,
+  "satellites": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G08",
+    "G09",
+    "G10",
+    "G14",
+    "G16",
+    "G17",
+    "G22",
+    "G23",
+    "G24",
+    "G25",
+    "G26",
+    "G27",
+    "G28",
+    "G31",
+    "G32"
+  ],
+  "sat_detail": {
+    "G": {
+      "G01": 1,
+      "G02": 1,
+      "G03": 1,
+      "G04": 1,
+      "G08": 1,
+      "G09": 1,
+      "G10": 1,
+      "G14": 1,
+      "G16": 1,
+      "G17": 1,
+      "G22": 1,
+      "G23": 1,
+      "G24": 1,
+      "G25": 1,
+      "G26": 1,
+      "G27": 1,
+      "G28": 1,
+      "G31": 1,
+      "G32": 1
+    }
+  },
+  "file_size": 1273,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_060000\\parsed_data\\澳大利亚_悉尼_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_060000\\parsed_data\\澳大利亚_悉尼_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0009311775419322.bin?auth_key=1775427030-0-0-2997e456042cacf934b47b9c2ae33b61",
+    "code": 0
+  }
+}

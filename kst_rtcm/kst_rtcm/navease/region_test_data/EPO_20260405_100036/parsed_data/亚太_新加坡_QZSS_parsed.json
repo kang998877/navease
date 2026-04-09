@@ -1,0 +1,23 @@
+{
+  "region": "亚太_新加坡",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010231775343721.bin?auth_key=1775355049-0-0-898cb26d9971cf10864a1ce325fd3db1",
+    "code": 0
+  }
+}

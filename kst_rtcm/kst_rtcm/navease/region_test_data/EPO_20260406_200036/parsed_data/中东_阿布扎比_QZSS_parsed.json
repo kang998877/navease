@@ -1,0 +1,23 @@
+{
+  "region": "中东_阿布扎比",
+  "system": "QZSS",
+  "data_type": "epo",
+  "num_satellites": 3,
+  "total_epochs": 72,
+  "satellites": [
+    "J04",
+    "J03",
+    "J02"
+  ],
+  "sat_epochs": {
+    "J04": 24,
+    "J03": 24,
+    "J02": 24
+  },
+  "file_size": 2571,
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010261775473622.bin?auth_key=1775477453-0-0-00a84b30c130cf007b87dbc546967363",
+    "code": 0
+  }
+}

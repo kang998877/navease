@@ -1,0 +1,57 @@
+{
+  "region": "南美_布宜诺斯艾利斯",
+  "system": "BDS",
+  "data_type": "eph",
+  "num_satellites": 17,
+  "total_epochs": 17,
+  "satellites": [
+    "C11",
+    "C14",
+    "C23",
+    "C25",
+    "C27",
+    "C28",
+    "C30",
+    "C32",
+    "C33",
+    "C34",
+    "C37",
+    "C41",
+    "C42",
+    "C43",
+    "C46",
+    "C49",
+    "C50"
+  ],
+  "sat_detail": {
+    "C": {
+      "C11": 1,
+      "C14": 1,
+      "C23": 1,
+      "C25": 1,
+      "C27": 1,
+      "C28": 1,
+      "C30": 1,
+      "C32": 1,
+      "C33": 1,
+      "C34": 1,
+      "C37": 1,
+      "C41": 1,
+      "C42": 1,
+      "C43": 1,
+      "C46": 1,
+      "C49": 1,
+      "C50": 1
+    }
+  },
+  "file_size": 1190,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_140000\\parsed_data\\南美_布宜诺斯艾利斯_BDS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_140000\\parsed_data\\南美_布宜诺斯艾利斯_BDS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0009101775451786.bin?auth_key=1775455832-0-0-5665fe60a96b01a36af2ee3d3541befa",
+    "code": 0
+  }
+}

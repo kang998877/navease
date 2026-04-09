@@ -1,0 +1,22 @@
+{
+  "sessions": {
+    "0e1220c2-a44b-450e-9277-da17eba2572f": {
+      "user_message_count": 79,
+      "agent_message_count": 912,
+      "start_timestamp": "2026-03-17T10:12:59+08:00",
+      "end_timestamp": "2026-03-17T10:12:59+08:00",
+      "markdown_size_bytes": 4061117,
+      "provider": "cursoride",
+      "last_updated": "2026-03-20T06:27:36Z"
+    },
+    "56819c27-a51c-4496-a7d6-753564fdb0a8": {
+      "user_message_count": 62,
+      "agent_message_count": 871,
+      "start_timestamp": "2026-03-03T14:50:31+08:00",
+      "end_timestamp": "2026-03-03T14:50:31+08:00",
+      "markdown_size_bytes": 664361,
+      "provider": "cursoride",
+      "last_updated": "2026-03-20T06:27:35Z"
+    }
+  }
+}

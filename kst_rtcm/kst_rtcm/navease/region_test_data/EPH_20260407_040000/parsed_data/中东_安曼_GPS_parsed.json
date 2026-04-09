@@ -1,0 +1,63 @@
+{
+  "region": "中东_安曼",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 20,
+  "total_epochs": 20,
+  "satellites": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G09",
+    "G11",
+    "G12",
+    "G16",
+    "G17",
+    "G19",
+    "G21",
+    "G25",
+    "G26",
+    "G28",
+    "G29",
+    "G30",
+    "G31"
+  ],
+  "sat_detail": {
+    "G": {
+      "G01": 1,
+      "G02": 1,
+      "G03": 1,
+      "G04": 1,
+      "G05": 1,
+      "G06": 1,
+      "G07": 1,
+      "G09": 1,
+      "G11": 1,
+      "G12": 1,
+      "G16": 1,
+      "G17": 1,
+      "G19": 1,
+      "G21": 1,
+      "G25": 1,
+      "G26": 1,
+      "G28": 1,
+      "G29": 1,
+      "G30": 1,
+      "G31": 1
+    }
+  },
+  "file_size": 1340,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260407_040000\\parsed_data\\中东_安曼_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260407_040000\\parsed_data\\中东_安曼_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0008951775498679.bin?auth_key=1775506214-0-0-6a243c6f8b3646937bc1ed205b78a3ce",
+    "code": 0
+  }
+}

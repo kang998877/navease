@@ -1,0 +1,7 @@
+{
+  "region": "中国_北京",
+  "system": "Galileo",
+  "data_type": "eph",
+  "error": "No module named 'kst_rtcm'",
+  "file_size": 1035
+}

@@ -1,0 +1,65 @@
+{
+  "region": "中东_巴格达",
+  "system": "Galileo",
+  "data_type": "eph",
+  "num_satellites": 21,
+  "total_epochs": 21,
+  "satellites": [
+    "E02",
+    "E03",
+    "E04",
+    "E06",
+    "E07",
+    "E08",
+    "E11",
+    "E13",
+    "E14",
+    "E15",
+    "E18",
+    "E19",
+    "E21",
+    "E25",
+    "E27",
+    "E28",
+    "E29",
+    "E30",
+    "E32",
+    "E34",
+    "E36"
+  ],
+  "sat_detail": {
+    "E": {
+      "E02": 1,
+      "E03": 1,
+      "E04": 1,
+      "E06": 1,
+      "E07": 1,
+      "E08": 1,
+      "E11": 1,
+      "E13": 1,
+      "E14": 1,
+      "E15": 1,
+      "E18": 1,
+      "E19": 1,
+      "E21": 1,
+      "E25": 1,
+      "E27": 1,
+      "E28": 1,
+      "E29": 1,
+      "E30": 1,
+      "E32": 1,
+      "E34": 1,
+      "E36": 1
+    }
+  },
+  "file_size": 1449,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_160000\\parsed_data\\中东_巴格达_Galileo.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260405_160000\\parsed_data\\中东_巴格达_Galileo.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0010071775375730.bin?auth_key=1775376619-0-0-9d08e4fd68ac0cfcc1341e593ff9ada0",
+    "code": 0
+  }
+}

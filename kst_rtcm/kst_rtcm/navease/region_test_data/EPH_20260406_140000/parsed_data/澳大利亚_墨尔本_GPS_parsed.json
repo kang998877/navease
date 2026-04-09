@@ -1,0 +1,63 @@
+{
+  "region": "澳大利亚_墨尔本",
+  "system": "GPS",
+  "data_type": "eph",
+  "num_satellites": 20,
+  "total_epochs": 20,
+  "satellites": [
+    "G02",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G11",
+    "G13",
+    "G14",
+    "G15",
+    "G17",
+    "G18",
+    "G19",
+    "G20",
+    "G21",
+    "G22",
+    "G24",
+    "G27",
+    "G30"
+  ],
+  "sat_detail": {
+    "G": {
+      "G02": 1,
+      "G04": 1,
+      "G05": 1,
+      "G06": 1,
+      "G07": 1,
+      "G08": 1,
+      "G09": 1,
+      "G11": 1,
+      "G13": 1,
+      "G14": 1,
+      "G15": 1,
+      "G17": 1,
+      "G18": 1,
+      "G19": 1,
+      "G20": 1,
+      "G21": 1,
+      "G22": 1,
+      "G24": 1,
+      "G27": 1,
+      "G30": 1
+    }
+  },
+  "file_size": 1340,
+  "output_files": {
+    "eph": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_140000\\parsed_data\\澳大利亚_墨尔本_GPS.eph",
+    "rtcm3": "D:\\navease - 副本\\kst_rtcm\\kst_rtcm\\navease\\region_test_data\\EPH_20260406_140000\\parsed_data\\澳大利亚_墨尔本_GPS.rtcm3"
+  },
+  "ksr_response": {
+    "payload_type": 0,
+    "url": "http://dl.navease.kisilicon.com/data/0009311775448181.bin?auth_key=1775455834-0-0-f572e98c867ba363446150a6c355aca0",
+    "code": 0
+  }
+}
